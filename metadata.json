@@ -1,0 +1,6 @@
+{
+  "name": "Aviation Life - Career Roadmap Webinar",
+  "description": "High converting responsive landing page for Aviation Life Live 2-Hour Career Roadmap Webinar",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

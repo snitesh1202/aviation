@@ -1,0 +1,31 @@
+@import "tailwindcss";
+
+@keyframes ctaPulse {
+  0%, 100% {
+    transform: scale(1);
+    box-shadow: 0 10px 25px -5px rgba(2, 132, 199, 0.4), 0 0 0 0 rgba(2, 132, 199, 0.4);
+  }
+  50% {
+    transform: scale(1.025);
+    box-shadow: 0 15px 30px -5px rgba(2, 132, 199, 0.6), 0 0 0 8px rgba(2, 132, 199, 0);
+  }
+}
+
+@keyframes amberCtaPulse {
+  0%, 100% {
+    transform: scale(1);
+    box-shadow: 0 10px 25px -5px rgba(245, 158, 11, 0.5), 0 0 0 0 rgba(245, 158, 11, 0.4);
+  }
+  50% {
+    transform: scale(1.025);
+    box-shadow: 0 15px 30px -5px rgba(245, 158, 11, 0.7), 0 0 0 8px rgba(245, 158, 11, 0);
+  }
+}
+
+.animate-cta-pulse {
+  animation: ctaPulse 2.8s infinite ease-in-out;
+}
+
+.animate-amber-cta-pulse {
+  animation: amberCtaPulse 2.8s infinite ease-in-out;
+}
